@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>JavaScript Practice</title>
+</head>
+<body>
+
+<script>
+  /* =========================
+     Problem 1: timesTable
+     ========================= */
+
+  function timesTable(number) {
+    for (let i = 1; i <= 12; i = i + 1) {
+      document.write(number + " x " + i + " = " + (number * i) + "<br>");
+    }
+  }
+
+  let userNumber = prompt("Enter a number for the times table:");
+  timesTable(Number(userNumber));
+
+  document.write("<hr>");
+
+  /* =========================
+     Problem 2: fahr2cels
+     ========================= */
+
+  function fahr2cels(ftemp) {
+    return (ftemp - 32) * (5 / 9);
+  }
+
+  document.write("32°F = " + fahr2cels(32) + "°C<br>");
+  document.write("68°F = " + fahr2cels(68) + "°C<br>");
+  document.write("100°F = " + fahr2cels(100) + "°C<br>");
+
+</script>
+
+</body>
+</html>
+
+

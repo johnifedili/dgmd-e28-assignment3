@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe Game</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-width: 600px;
+      min-height: 100vh;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* required: turn indicator is a div with a border */
+    .turn-indicator {
+      font-size: 18px;
+      border: 2px solid #222;
+      padding: 8px 14px;
+      border-radius: 10px;
+    }
+
+    .board {
+      display: grid;
+      grid-template-columns: repeat(3, 100px);
+      grid-template-rows: repeat(3, 100px);
+    }
+
+    .square {
+      width: 100px;
+      height: 100px;
+      margin: 5px;
+      border: 2px solid #222;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: 700;
+      background: #fff;
+    }
+
+    .square:hover {
+      background: #e9f2ff;
+    }
+
+    .controls {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page">
+    <h1>Tic Tac Toe Game</h1>
+
+    <div class="turn-indicator">X's Turn</div>
+
+    <div class="board">
+      <!-- NOTE: you may not change this code -->
+      <script>
+        const NUM_SQUARES = 9;
+
+        for (i=0; i<NUM_SQUARES; i++)
+        {
+          id = "sq"+i;
+          document.write( "<div class='square' id='" + id + "'></div>" );
+        }
+      </script>
+    </div>
+
+    <!-- second script: place 2 X's and 1 O using innerHTML -->
+    <script>
+      document.getElementById("sq1").innerHTML = "X";
+      document.getElementById("sq2").innerHTML = "X";
+      document.getElementById("sq8").innerHTML = "O";
+    </script>
+
+    <div class="controls">
+      <button type="button">Start Game</button>
+
+      <a href="https://en.wikipedia.org/wiki/Tic-tac-toe" target="_blank" rel="noopener noreferrer">
+        Learn about Tic-tac-toe on Wikipedia
+      </a>
+    </div>
+  </div>
+</body>
+</html>
